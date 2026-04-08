@@ -1,1 +1,1 @@
-﻿Console.WriteLine("Hello,wen");
+﻿Console.WriteLine("Hello,NTUST");
